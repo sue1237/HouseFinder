@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">HouseFinder</string>
+    <string name="title_activity_main">HouseFinder</string>
+    <string name="package_name">com.housefinder.app</string>
+    <string name="custom_url_scheme">com.housefinder.app</string>
+</resources>
